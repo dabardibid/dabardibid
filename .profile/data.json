@@ -1,0 +1,290 @@
+{
+ "key": "e94de850",
+ "stars": 43,
+ "contributions": 714,
+ "repos": 13,
+ "followers": 14,
+ "languages": [
+  [
+   "C++",
+   1563238
+  ],
+  [
+   "C",
+   238798
+  ],
+  [
+   "C#",
+   81045
+  ],
+  [
+   "JavaScript",
+   66788
+  ],
+  [
+   "HTML",
+   2589
+  ],
+  [
+   "CSS",
+   1978
+  ],
+  [
+   "Vim Script",
+   478
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 14,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 3,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 13
+ },
+ "pins": [
+  {
+   "name": "Budget-Backrooms",
+   "url": "https://github.com/dabardibid/Budget-Backrooms",
+   "text": "Open-source Singleplayer Backrooms game in Unreal Engine 4, and on a low ass budget.",
+   "fork": false,
+   "stars": 37,
+   "language": "C++",
+   "topics": [
+    "game-development",
+    "ue4",
+    "unreal-engine",
+    "unreal-engine-4",
+    "backrooms",
+    "open-source"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Budget-Backrooms",
+   "url": "https://github.com/dabardibid/Budget-Backrooms",
+   "text": "Open-source Singleplayer Backrooms game in Unreal Engine 4, and on a low ass budget.",
+   "fork": false,
+   "stars": 37,
+   "language": "C++",
+   "topics": [
+    "game-development",
+    "ue4",
+    "unreal-engine",
+    "unreal-engine-4",
+    "backrooms",
+    "open-source"
+   ]
+  },
+  {
+   "name": "WindowsIconCustomization",
+   "url": "https://github.com/dabardibid/WindowsIconCustomization",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LocalizationEditorNET9",
+   "url": "https://github.com/dabardibid/LocalizationEditorNET9",
+   "text": "Modified stuff from rionix/LocalizationUE4. Unfortunately vibe-coded, hate me later.",
+   "fork": false,
+   "stars": 2,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "MicaForEveryone",
+   "url": "https://github.com/dabardibid/MicaForEveryone",
+   "text": "Mica For Everyone is a tool to enable backdrop effects on the title bars of Win32 apps on Windows 11.",
+   "fork": true,
+   "stars": 2,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Clippy",
+   "url": "https://github.com/dabardibid/Clippy",
+   "text": "Bring back Clippy on Windows 10/11!",
+   "fork": true,
+   "stars": 2,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Wino-Mail",
+   "url": "https://github.com/dabardibid/Wino-Mail",
+   "text": "Built-in Mail & Calendars app clone for Windows.",
+   "fork": true,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Budget-Docs",
+   "url": "https://github.com/dabardibid/Budget-Docs",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "dabardibid",
+   "url": "https://github.com/dabardibid/dabardibid",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "zotify",
+   "url": "https://github.com/dabardibid/zotify",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "PlotSquared",
+   "url": "https://github.com/dabardibid/PlotSquared",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "lambdapse",
+   "url": "https://github.com/dabardibid/lambdapse",
+   "text": "Multi-purpose Discord Bot",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "doughnutweb",
+   "url": "https://github.com/dabardibid/doughnutweb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "nolanbot",
+   "url": "https://github.com/dabardibid/nolanbot",
+   "text": "NolanBot's code available to the public",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
