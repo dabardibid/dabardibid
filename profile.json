@@ -145,8 +145,8 @@
     "items": [
       {
         "icon": "language",
-        "label": "My website",
-        "url": "https://example.com",
+        "label": "dabar.dev",
+        "url": "https://dabar.dev",
         "style": "filled"
       },
       {
@@ -155,6 +155,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
