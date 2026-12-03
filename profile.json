@@ -18,7 +18,6 @@
     "buttons"
   ],
   "hidden": [
-    "socials",
     "about",
     "stack",
     "streak"
@@ -130,16 +129,12 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "icon": "mail",
+        "url": "dabardev@dabar.dev"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.gg/WVuTB56ag4"
       }
     ],
     "variant": "chip",
