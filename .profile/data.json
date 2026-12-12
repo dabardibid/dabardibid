@@ -1,5 +1,5 @@
 {
- "key": "abec0791",
+ "key": "c0260a74",
  "stars": 42,
  "contributions": 782,
  "repos": 13,
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 13
  },
  "pins": [
