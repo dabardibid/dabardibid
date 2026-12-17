@@ -1,9 +1,9 @@
 {
- "key": "7250df0d",
+ "key": "eda0ac6b",
  "stars": 42,
  "contributions": 788,
  "repos": 15,
- "followers": 14,
+ "followers": 13,
  "languages": [
   [
    "C++",
@@ -128,9 +128,13 @@
    {
     "c": 1,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
